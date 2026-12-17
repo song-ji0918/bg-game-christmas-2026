@@ -2,6 +2,11 @@
 const holidayLanguage = (() => {
   const supported = {'zh-CN':'简体中文',en:'English',ko:'한국어','zh-Hant':'繁體中文'};
   const strings = new Map(`
+。|.|.|。
+首档条件：|First-tier eligibility:|1단계 조건:|首檔條件：
+，且有效流水达到|and eligible wagering of|및 유효 베팅|，且有效流水達到
+领取方式：|How to claim:|수령 방법:|領取方式：
+符合活动条件后，请联系 BG.GAME 官方客服。|Contact official BG.GAME support once you meet the event requirements.|이벤트 조건을 충족한 후 BG.GAME 공식 고객센터에 문의하세요.|符合活動條件後，請聯絡 BG.GAME 官方客服。
 两项均达标后，联系官方客服领取。|Meet both requirements, then contact official support to claim.|두 조건을 모두 충족한 후 공식 고객센터에 문의하여 받으세요.|兩項均達標後，聯絡官方客服領取。
 有效流水|Eligible wagering|유효 베팅|有效流水
 达标后请联系官方客服领取。|Contact official support to claim once you qualify.|조건을 충족하면 공식 고객센터에 문의하여 받으세요.|達標後請聯絡官方客服領取。
