@@ -695,3 +695,5 @@ html:lang(en) .today .panel-title .gift-emphasis{text-transform:lowercase}
  .banner-background::before,.banner-background.video-ready::before{background-size:cover}
  .banner-background video{object-position:center}
 }
+
+.today .daily-copy .claim-hint,.reference-fundline #nextReward .claim-hint{white-space:normal}

@@ -2,6 +2,12 @@
 const holidayLanguage = (() => {
   const supported = {'zh-CN':'简体中文',en:'English',ko:'한국어','zh-Hant':'繁體中文'};
   const strings = new Map(`
+达标后请联系官方客服领取。|Contact official support to claim once you qualify.|조건을 충족하면 공식 고객센터에 문의하여 받으세요.|達標後請聯絡官方客服領取。
+达标后怎么领取奖励？|How do I claim rewards once I qualify?|조건을 충족하면 보상을 어떻게 받나요?|達標後怎麼領取獎勵？
+每日抽奖券和里程碑奖励达标后，均需联系 BG.GAME 官方客服领取。本页不办理领奖。|Contact official BG.GAME support to claim daily draw tickets or milestone rewards once you qualify. Rewards cannot be claimed on this page.|조건을 충족한 일일 추첨권과 마일스톤 보상은 BG.GAME 공식 고객센터에 문의하여 받으세요. 이 페이지에서는 보상을 받을 수 없습니다.|每日抽獎券和里程碑獎勵達標後，均需聯絡 BG.GAME 官方客服領取。本頁不辦理領獎。
+活动期间累计充值和相应的有效流水均达标后，请联系 BG.GAME 官方客服领取对应奖励。每档仅可领取一次。|Once both the total deposit and eligible wagering requirements are met, contact official BG.GAME support to claim the corresponding reward. Each tier can be claimed only once.|누적 충전액과 해당 유효 베팅 요건을 모두 충족하면 BG.GAME 공식 고객센터에 문의하여 해당 보상을 받으세요. 각 단계의 보상은 한 번만 받을 수 있습니다.|活動期間累計充值和相應的有效流水均達標後，請聯絡 BG.GAME 官方客服領取對應獎勵。每檔僅可領取一次。
+每日抽奖券：满足单笔充值及 2 倍有效流水要求后，请联系 BG.GAME 官方客服领取。核定后的抽奖券发至 BG.GAME 每日抽奖，转盘奖品沿用每日抽奖规则。|Daily draw tickets: Once a single deposit and the 2× eligible wagering requirement are met, contact official BG.GAME support to claim your tickets. Approved tickets go to the BG.GAME Daily Draw, under its existing prize rules.|일일 추첨권: 단일 충전과 2배 유효 베팅 조건을 충족한 후 BG.GAME 공식 고객센터에 문의하여 받으세요. 확인된 추첨권은 BG.GAME 일일 추첨에 지급되며, 경품은 기존 일일 추첨 규칙을 따릅니다.|每日抽獎券：滿足單筆充值及 2 倍有效流水要求後，請聯絡 BG.GAME 官方客服領取。核定後的抽獎券發至 BG.GAME 每日抽獎，轉盤獎品沿用每日抽獎規則。
+倍有效流水均达标后，请联系 BG.GAME 官方客服领取对应档位奖励，每档只能领一次。|times that tier’s threshold in eligible wagers. Then contact official BG.GAME support to claim that tier’s reward. Each tier can be claimed only once.|배에 해당하는 유효 베팅 조건을 모두 충족하면 BG.GAME 공식 고객센터에 문의하여 해당 단계의 보상을 받으세요. 각 단계의 보상은 한 번만 받을 수 있습니다.|倍有效流水均達標後，請聯絡 BG.GAME 官方客服領取對應檔位獎勵，每檔只能領一次。
 当日单笔到账充值满 US$20，并完成该笔充值金额 2 倍的有效流水。|Make a single credited deposit of at least US$20 that day and complete eligible wagering equal to twice that deposit.|당일 한 건의 충전액이 US$20 이상 입금되고 해당 충전액의 2배에 해당하는 유효 베팅을 완료해야 합니다.|當日單筆入帳充值滿 US$20，並完成該筆充值金額 2 倍的有效流水。
 每日可获抽奖券（张）|Daily draw tickets available|일일 획득 가능 추첨권(장)|每日可獲抽獎券（張）
 里程碑奖励合计|Total milestone rewards|마일스톤 보상 합계|里程碑獎勵合計
