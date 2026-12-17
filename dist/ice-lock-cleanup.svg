@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 269 280">
+<defs>
+ <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#23649d"/>
+  <stop offset=".21" stop-color="#428ecb"/>
+  <stop offset=".52" stop-color="#69ace0"/>
+  <stop offset=".82" stop-color="#83c2ea"/>
+  <stop offset="1" stop-color="#92cbee"/>
+ </linearGradient>
+ <filter id="feather" x="-30%" y="-25%" width="160%" height="150%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<path d="M95 73 97 53q9-24 37-26 23 0 34 15 9 11 9 30 13 1 16 13l1 45q-1 21-15 26l-73 2q-24-2-24-22V88q0-13 13-15Z" fill="url(#ice)" filter="url(#feather)"/>
+</svg>
