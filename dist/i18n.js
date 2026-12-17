@@ -2,6 +2,8 @@
 const holidayLanguage = (() => {
   const supported = {'zh-CN':'简体中文',en:'English',ko:'한국어','zh-Hant':'繁體中文'};
   const strings = new Map(`
+两项均达标后，联系官方客服领取。|Meet both requirements, then contact official support to claim.|두 조건을 모두 충족한 후 공식 고객센터에 문의하여 받으세요.|兩項均達標後，聯絡官方客服領取。
+有效流水|Eligible wagering|유효 베팅|有效流水
 达标后请联系官方客服领取。|Contact official support to claim once you qualify.|조건을 충족하면 공식 고객센터에 문의하여 받으세요.|達標後請聯絡官方客服領取。
 达标后怎么领取奖励？|How do I claim rewards once I qualify?|조건을 충족하면 보상을 어떻게 받나요?|達標後怎麼領取獎勵？
 每日抽奖券和里程碑奖励达标后，均需联系 BG.GAME 官方客服领取。本页不办理领奖。|Contact official BG.GAME support to claim daily draw tickets or milestone rewards once you qualify. Rewards cannot be claimed on this page.|조건을 충족한 일일 추첨권과 마일스톤 보상은 BG.GAME 공식 고객센터에 문의하여 받으세요. 이 페이지에서는 보상을 받을 수 없습니다.|每日抽獎券和里程碑獎勵達標後，均需聯絡 BG.GAME 官方客服領取。本頁不辦理領獎。
